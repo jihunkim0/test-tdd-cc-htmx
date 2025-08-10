@@ -1,0 +1,47 @@
+{
+  "timestamp": 1754822273.510872,
+  "todos": {
+    "todos": [
+      {
+        "content": "Add search/filter functionality",
+        "status": "completed",
+        "id": "1"
+      },
+      {
+        "content": "Add priority levels for todos",
+        "status": "completed",
+        "id": "2"
+      },
+      {
+        "content": "Add SQLite database persistence",
+        "status": "completed",
+        "id": "3"
+      },
+      {
+        "content": "Add export/import JSON functionality",
+        "status": "completed",
+        "id": "4"
+      },
+      {
+        "content": "Add keyboard shortcuts",
+        "status": "completed",
+        "id": "5"
+      },
+      {
+        "content": "Add dark mode toggle",
+        "status": "completed",
+        "id": "6"
+      },
+      {
+        "content": "Run tests and format code",
+        "status": "completed",
+        "id": "7"
+      },
+      {
+        "content": "Commit changes",
+        "status": "in_progress",
+        "id": "8"
+      }
+    ]
+  }
+}
