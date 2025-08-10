@@ -1,0 +1,11 @@
+<li class="todo-item {% if todo.done %}done{% endif %}">
+    <div class="todo-checkbox" 
+         hx-put="/todo/{{ todo.id }}/toggle" 
+         hx-target="closest li" 
+         hx-swap="outerHTML"></div>
+    <span class="todo-text">{{ todo.text }}</span>
+    <button class="delete-btn" 
+            hx-delete="/todo/{{ todo.id }}" 
+            hx-target="closest li" 
+            hx-swap="outerHTML swap:0.3s">Delete</button>
+</li>
