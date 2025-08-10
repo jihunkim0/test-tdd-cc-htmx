@@ -13,5 +13,5 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "cc-validator>=2.3.0",
+    "cc-validator>=2.4.0",
 ]

@@ -113,7 +113,7 @@ wheels = [
 
 [[package]]
 name = "cc-validator"
-version = "2.3.0"
+version = "2.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -122,9 +122,9 @@ dependencies = [
     { name = "google-genai" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/70/ec/603bc89ac653183c8ed6ec00ae86185b81c5242a3f681db75ead7502db39/cc_validator-2.3.0.tar.gz", hash = "sha256:e5e8df07c39cea0b36f4af5188e98d60c7887778aaed62f780af961abaa9ec1a", size = 140703, upload-time = "2025-08-08T13:00:11.038Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0b/08/3ce17c7288b948ccc7e39f73fe02007169cda880ba3d5631e3c2f5c1665a/cc_validator-2.4.0.tar.gz", hash = "sha256:71c395348498af5b6b3bbb78634a182e296082ecfa0a40b45a66eb0c1026fee4", size = 149924, upload-time = "2025-08-10T12:16:24.481Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a3/f1/f7a0e5c51d34dd9cf80eb8d75c2dad633204d245dfce579213b29629832c/cc_validator-2.3.0-py3-none-any.whl", hash = "sha256:6aa53ecb7e0bcaa9b158fa7163066101b74a82a98d473852ab87188e24c3fd46", size = 63330, upload-time = "2025-08-08T13:00:09.352Z" },
+    { url = "https://files.pythonhosted.org/packages/23/4f/42f4ed37b71eb738a696da2bb9548d6516612d3af7885423da163c950615/cc_validator-2.4.0-py3-none-any.whl", hash = "sha256:48c739286d22d09cf4e956b0a2b803a243830bc073b3e64fedfe22840b006ea5", size = 58765, upload-time = "2025-08-10T12:16:22.96Z" },
 ]
 
 [[package]]
@@ -1008,7 +1008,7 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
-dev = [{ name = "cc-validator", specifier = ">=2.3.0" }]
+dev = [{ name = "cc-validator", specifier = ">=2.4.0" }]
 
 [[package]]
 name = "typing-extensions"

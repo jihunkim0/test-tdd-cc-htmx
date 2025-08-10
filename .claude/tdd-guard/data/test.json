@@ -1,0 +1,39 @@
+{
+  "testModules": [
+    {
+      "moduleId": "test_main.py",
+      "tests": [
+        {
+          "name": "test_app_exists",
+          "fullName": "test_main.py::test_app_exists",
+          "state": "passed"
+        },
+        {
+          "name": "test_health_check",
+          "fullName": "test_main.py::test_health_check",
+          "state": "passed"
+        },
+        {
+          "name": "test_static_files_mounted",
+          "fullName": "test_main.py::test_static_files_mounted",
+          "state": "passed"
+        },
+        {
+          "name": "test_root_page_loads",
+          "fullName": "test_main.py::test_root_page_loads",
+          "state": "passed"
+        },
+        {
+          "name": "test_htmx_request_detection",
+          "fullName": "test_main.py::test_htmx_request_detection",
+          "state": "passed"
+        },
+        {
+          "name": "test_create_item_form",
+          "fullName": "test_main.py::test_create_item_form",
+          "state": "passed"
+        }
+      ]
+    }
+  ]
+}

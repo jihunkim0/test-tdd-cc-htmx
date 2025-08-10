@@ -1,89 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TDD Todo App Pro with HTMX</title>
-    <script src="https://unpkg.com/htmx.org@2.0.3"></script>
-    <link rel="stylesheet" href="/static/styles.css">
+    <title>HTMX FastAPI App</title>
 </head>
-<body class="{{ 'dark' if dark_mode else '' }}" hx-trigger="keyup[key=='d' && ctrlKey] from:body" hx-post="/toggle-dark-mode">
-    <div class="container">
-        <div class="header">
-            <h1>TDD Todo App Pro</h1>
-            <button class="dark-toggle" hx-post="/toggle-dark-mode" hx-target="body" hx-swap="outerHTML">🌓</button>
-        </div>
-        <p class="subtitle">Advanced HTMX + FastAPI + SQLite</p>
-        
-        <div class="stats" hx-get="/stats" hx-trigger="load, every 2s">
-            <div>Loading stats...</div>
-        </div>
-        
-        <div class="search-bar">
-            <input type="text" 
-                   placeholder="Search todos... (Ctrl+F)" 
-                   hx-get="/search" 
-                   hx-trigger="keyup changed delay:300ms" 
-                   hx-target="#todo-list"
-                   hx-params="*"
-                   name="q"
-                   id="search-input">
-        </div>
-        
-        <form class="add-form" hx-post="/add-todo" hx-target="#todo-list" hx-swap="afterbegin" hx-on="htmx:afterRequest: this.reset()">
-            <input type="text" name="todo" placeholder="What needs to be done? (Ctrl+N)" required id="todo-input">
-            <select name="priority" class="priority-select">
-                <option value="0">Low</option>
-                <option value="1">Medium</option>
-                <option value="2">High</option>
-            </select>
-            <button type="submit">Add Todo</button>
-        </form>
-        
-        <div class="toolbar">
-            <button hx-delete="/clear-completed" hx-confirm="Clear all completed todos?">Clear Completed</button>
-            <a href="/export" download="todos.json" class="button">Export JSON</a>
-            <form hx-post="/import" hx-encoding="multipart/form-data" style="display: inline;">
-                <input type="file" name="file" accept=".json" id="import-file" style="display: none;" 
-                       hx-trigger="change" hx-target="#todo-list">
-                <label for="import-file" class="button">Import JSON</label>
-            </form>
-        </div>
-        
-        <ul id="todo-list" class="todo-list">
-            {% for todo in todos %}
-                {% include "todo_item.html" %}
-            {% endfor %}
-        </ul>
-        
-        <div id="todo-list-container" hx-get="/search" hx-trigger="load" hx-include="[name='q']"></div>
-        
-        <div class="features">
-            <h3>Pro Features</h3>
-            <ul>
-                <li>SQLite database persistence</li>
-                <li>Priority levels (High/Medium/Low)</li>
-                <li>Search and filter todos</li>
-                <li>Dark mode toggle (Ctrl+D)</li>
-                <li>Export/Import JSON data</li>
-                <li>Clear all completed</li>
-                <li>Keyboard shortcuts (Ctrl+N, Ctrl+F)</li>
-                <li>Real-time statistics</li>
-            </ul>
-        </div>
-    </div>
-    
-    <script>
-        document.addEventListener('keydown', function(e) {
-            if (e.ctrlKey && e.key === 'n') {
-                e.preventDefault();
-                document.getElementById('todo-input').focus();
-            }
-            if (e.ctrlKey && e.key === 'f') {
-                e.preventDefault();
-                document.getElementById('search-input').focus();
-            }
-        });
-    </script>
+<body>
+    <h1>Welcome to HTMX FastAPI App</h1>
 </body>
 </html>

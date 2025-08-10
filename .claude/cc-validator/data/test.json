@@ -1,0 +1,50 @@
+{
+  "timestamp": 1754829288.0403368,
+  "expiry": 1754830488.0403368,
+  "test_results": {
+    "timestamp": 1754829287.9116466,
+    "status": "passed",
+    "total_tests": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0,
+    "duration": 0.12868762016296387,
+    "passes": [
+      {
+        "test": "test_main.py::test_app_exists",
+        "duration": 0.016355152998585254,
+        "file": "test_main.py"
+      },
+      {
+        "test": "test_main.py::test_health_check",
+        "duration": 0.006328813000436639,
+        "file": "test_main.py"
+      },
+      {
+        "test": "test_main.py::test_static_files_mounted",
+        "duration": 0.0014547320024576038,
+        "file": "test_main.py"
+      },
+      {
+        "test": "test_main.py::test_root_page_loads",
+        "duration": 0.0018536210009187926,
+        "file": "test_main.py"
+      },
+      {
+        "test": "test_main.py::test_htmx_request_detection",
+        "duration": 0.0007998900000529829,
+        "file": "test_main.py"
+      },
+      {
+        "test": "test_main.py::test_create_item_form",
+        "duration": 0.001938448000146309,
+        "file": "test_main.py"
+      }
+    ],
+    "failures": [],
+    "errors_list": [],
+    "skipped_list": [],
+    "collection_errors": []
+  }
+}
