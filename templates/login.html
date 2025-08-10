@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App Pro - Login</title>
+    <script src="https://unpkg.com/htmx.org@2.0.3"></script>
+    <link rel="stylesheet" href="/static/auth.css">
+</head>
+<body>
+    <div class="login-container">
+        <h1>Todo App Pro</h1>
+        <p class="subtitle">Enterprise Todo Management</p>
+        
+        {% if error %}
+        <div class="error">{{ error }}</div>
+        {% endif %}
+        
+        <form id="auth-form" hx-post="/signup" hx-target="body">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            
+            <button type="submit" id="submit-btn">Sign Up</button>
+        </form>
+        
+        <div class="toggle-form">
+            <span id="toggle-text">Already have an account?</span>
+            <a href="#" onclick="toggleForm()">Login</a>
+        </div>
+        
+        <div class="demo-info">
+            <strong>Demo Account:</strong><br>
+            Username: demo<br>
+            Password: demo123
+        </div>
+    </div>
+    
+    <script>
+        let isLogin = false;
+        
+        function toggleForm() {
+            isLogin = !isLogin;
+            const form = document.getElementById('auth-form');
+            const submitBtn = document.getElementById('submit-btn');
+            const toggleText = document.getElementById('toggle-text');
+            const toggleLink = document.querySelector('.toggle-form a');
+            
+            if (isLogin) {
+                form.setAttribute('hx-post', '/login');
+                submitBtn.textContent = 'Login';
+                toggleText.textContent = "Don't have an account?";
+                toggleLink.textContent = 'Sign Up';
+            } else {
+                form.setAttribute('hx-post', '/signup');
+                submitBtn.textContent = 'Sign Up';
+                toggleText.textContent = 'Already have an account?';
+                toggleLink.textContent = 'Login';
+            }
+            
+            htmx.process(form);
+            return false;
+        }
+    </script>
+</body>
+</html>
